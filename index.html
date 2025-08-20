@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ร้านหนังสือ Book Haven</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+        header {
+            background-color: #4a90e2;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+        }
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            overflow: hidden;
+        }
+        nav li {
+            float: left;
+        }
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+        }
+        nav a:hover {
+            background-color: #575757;
+        }
+        .banner {
+            width: 100%;
+            height: 300px;
+            background-image: url('https://images.unsplash.com/photo-1512820790803-83ca734da794');
+            background-size: cover;
+            background-position: center;
+        }
+        .content {
+            padding: 20px;
+        }
+        .book-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .book-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 200px;
+            text-align: center;
+            padding: 10px;
+        }
+        .book-card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Book Book</h1>
+    <p>ร้านหนังสือสำหรับทุกคน</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">หน้าแรก</a></li>
+        <li><a href="#">หนังสือใหม่</a></li>
+        <li><a href="#">หมวดหมู่</a></li>
+        <li><a href="#">โปรโมชั่น</a></li>
+        <li><a href="#">ติดต่อเรา</a></li>
+    </ul>
+</nav>
+
+<div class="banner"></div>
+
+<div class="content">
+    <h2>หนังสือแนะนำ</h2>
+    <div class="book-section">
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" alt="Book 1">
+            <h3>ปรัชญาแห่งชีวิต</h3>
+            <p>นักเขียน: สมชาย ตัวอย่าง</p>
+        </div>
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="Book 2">
+            <h3>การผจญภัยในโลกกว้าง</h3>
+            <p>นักเขียน: สุมิตร ตัวอย่าง</p>
+        </div>
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1529655683826-aba9b3e77383" alt="Book 3">
+            <h3>สูตรสำเร็จธุรกิจ</h3>
+            <p>นักเขียน: นันทิดา ตัวอย่าง</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Book Haven | ที่อยู่: กรุงเทพฯ | โทร: 02-123-4567</p>
+</footer>
+
+</body>
+</html>
